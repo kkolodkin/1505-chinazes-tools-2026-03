@@ -4,6 +4,8 @@ import Game2
 import Game3
 import Game4
 import Game5
+import Game6
+
 
 def print_menu():
     print(
@@ -15,7 +17,10 @@ Menu options
 2. Guess the number
 3. Cows game
 4. Tic Tac Toe
-5. 
+5. Rock Paper Scissors
+6. Password generator
+7. Number generators
+8. Exit
 ============================
 ''')
 
