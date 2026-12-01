@@ -39,9 +39,9 @@ def fetch_question():
 
 def ask_question(question):
     """Показывает вопрос и варианты. Возвращает:
-        True  - ответ верный,
-        False - ответ неверный,
-        None  - пользователь решил закончить игру.
+    True  - ответ верный,
+    False - ответ неверный,
+    None  - пользователь решил закончить игру.
     """
     print(f"\n{question['text']}\n")
     for number, option in enumerate(question["options"], start=1):

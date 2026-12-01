@@ -2,7 +2,7 @@ import random
 
 
 def run():
-    DIGITS = '0123456789'
+    DIGITS = "0123456789"
     new_game = True
 
     print("Игра «Быки и коровы»")
@@ -12,7 +12,7 @@ def run():
 
     while new_game:
         # Загадываем 4 разные цифры
-        secret = ''.join(random.sample(DIGITS, 4))
+        secret = "".join(random.sample(DIGITS, 4))
         attempts = 0
         print("\nЯ загадал число. Попробуйте угадать!")
 
@@ -48,11 +48,11 @@ def run():
         # Предложение новой игры
         while 1:
             answer = input("\nСыграем ещё раз? (да/нет): ").strip().lower()
-            if answer in ('да'):
+            if answer in ("да"):
                 new_game = True
                 print()
                 break
-            elif answer in ('нет'):
+            elif answer in ("нет"):
                 new_game = False
                 print()
                 break

@@ -3,7 +3,7 @@ import textwrap
 
 MIN_COUNT = 1
 MAX_COUNT = 1000
-LIMIT = 10 ** 10  # допустимые границы
+LIMIT = 10**10  # допустимые границы
 
 
 def ask_int(prompt, low, high):
@@ -12,7 +12,7 @@ def ask_int(prompt, low, high):
         text = input(prompt).strip()
         try:
             if "_" in text:
-                raise ValueError 
+                raise ValueError
             value = int(text)
         except ValueError:
             print("Please enter an integer.")
@@ -51,7 +51,9 @@ def ask_play_again():
 def run():
     print("=== Random number generator ===")
     while True:
-        count = ask_int(f"How many numbers ({MIN_COUNT} to {MAX_COUNT})? ", MIN_COUNT, MAX_COUNT)
+        count = ask_int(
+            f"How many numbers ({MIN_COUNT} to {MAX_COUNT})? ", MIN_COUNT, MAX_COUNT
+        )
         low, high = ask_range()
 
         numbers = generate_numbers(count, low, high)

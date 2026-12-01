@@ -11,9 +11,15 @@ BEATS = {
 
 # допустимые варианты
 ALIASES = {
-    "rock": "rock", "r": "rock", "1": "rock",
-    "scissors": "scissors", "s": "scissors", "2": "scissors",
-    "paper": "paper", "p": "paper", "3": "paper",
+    "rock": "rock",
+    "r": "rock",
+    "1": "rock",
+    "scissors": "scissors",
+    "s": "scissors",
+    "2": "scissors",
+    "paper": "paper",
+    "p": "paper",
+    "3": "paper",
 }
 
 
